@@ -1,22 +1,15 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"] });
-
 export const metadata: Metadata = {
-  title: "簡易ダクト2Dアプリ",
-  description: "ブラウザで使える簡易的なダクト設計2Dアプリケーションです。",
+  title: "Project Chimera",
+  description: "A new world built by Gemi-tan for the Master",
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ja">
-      <body className={inter.className}>{children}</body>
+    <html lang="ja" className="h-full bg-gray-900">
+      <body className="h-full">{children}</body>
     </html>
   );
 }
